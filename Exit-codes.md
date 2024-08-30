@@ -5,7 +5,7 @@
 ### `1`
 ▶️ an unspecified error occurred
 > ℹ️ view logfile.txt for more information
-# IO-operation `001xxxxxx`
-## file operation `001001xxx`
+# `001xxxxxx` IO-operation
+## `001001xxx` file operation
 ### `001001001`
 ℹ️ an error occurred when trying to read the contents of a .txt file

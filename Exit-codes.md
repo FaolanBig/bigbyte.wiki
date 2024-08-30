@@ -1,6 +1,6 @@
 > ℹ️ The exit code only points to the most recent major error which occurred during the execution of bigbyte
 >
-> ℹ️ changes of the global error level can be found in logfile.txt when searching for the keyword `GlobalErrorLevel_setTo:`
+> ℹ️ changes of the global error level can be found in logfile.txt when searching for the keyword `GlobalErrorLevel_setTo:` like show here with `grep`
 
 ```bash
 grep "GlobalErrorLevel_setTo:" logfile.txt

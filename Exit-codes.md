@@ -2,6 +2,10 @@
 >
 > ℹ️ changes of the global error level can be found in logfile.txt when searching for the keyword `GlobalErrorLevel_setTo:`
 
+```bash
+grep "GlobalErrorLevel_setTo:" logfile.txt
+```
+
 # general error codes
 ### `0`
 ▶️ no major errors occurred

@@ -16,3 +16,7 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 ## `001001xxx` file operation
 ### `001001001`
 ℹ️ an error occurred when trying to read the contents of a .txt file
+
+# `002xxxxxx` something with detection
+## `002001xxx` software
+### `002001001` an error when detecting the operating system and its version

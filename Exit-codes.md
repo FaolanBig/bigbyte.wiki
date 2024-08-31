@@ -7,15 +7,12 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 ```
 
 # general error codes
-### `0`
-▶️ no major errors occurred
-### `1`
-▶️ an unspecified error occurred
+### `0` no major errors occurred
+### `1` an unspecified error occurred
 > ℹ️ view logfile.txt for more information
 # `001xxxxxx` IO-operation
 ## `001001xxx` file operation
-### `001001001`
-ℹ️ an error occurred when trying to read the contents of a .txt file
+### `001001001` an error occurred when trying to read the contents of a .txt file
 
 # `002xxxxxx` something with detection
 ## `002001xxx` software

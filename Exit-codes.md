@@ -23,3 +23,7 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 # `002xxxxxx` something with detection
 ## `002001xxx` software
 - `002001001` an error when detecting the operating system and its version
+
+# `003xxxxxx` something the user has done
+## `003001xxx` something wrong with the user input
+- `003001001` to few arguments: missing package name

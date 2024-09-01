@@ -12,14 +12,14 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 > ℹ️ view logfile.txt for more information
 # `001xxxxxx` IO-operation
 ## `001001xxx` file operation
-### `001001001` an error occurred when trying to read the contents of a .txt file
-### `001001002` an error occurred when trying to read the contents of a .json file
-### `001001003` an error occurred when trying to read the contents of INDEX_remote.json
-### `001001004` an error occurred when trying to read the contents of INDEX_local.json
+- `001001001` an error occurred when trying to read the contents of a .txt file
+- `001001002` an error occurred when trying to read the contents of a .json file
+- `001001003` an error occurred when trying to read the contents of INDEX_remote.json
+- `001001004` an error occurred when trying to read the contents of INDEX_local.json
 
 ## `001002xxx` encoding/decoding
-### `001002001` something went wrong when deserializing IndexFile_remote
+- `001002001` something went wrong when deserializing IndexFile_remote
 
 # `002xxxxxx` something with detection
 ## `002001xxx` software
-### `002001001` an error when detecting the operating system and its version
+- `002001001` an error when detecting the operating system and its version

@@ -24,7 +24,7 @@ This is what the `INDEX_main.json` looks like:
       },
       "size_download_MB": 10,
       "size_file_MB": 20,
-      "install_instructions": "unzip=DB-Matcher-v5.zip",
+      "install_instructions": ["unzip=example-package.zip"],
       "executable": {
         "windows": "example.exe",
         "linux": "example.bin"
@@ -39,5 +39,13 @@ This is what the `INDEX_main.json` looks like:
 > ℹ️ the information, which lets bigbyte know what to do after downloading the release or source code to install it properly and make it executable
 >
 > ℹ️ all commands here will be executed sequencial (one by one)
+>
+> ℹ️ the instructions can be implemented by using the following syntax
+
+```bigbyte_index_install_instructions
+"install_instructions": ["instruction=value", "special_instruction='value another value'"]
+```
+
 
 **instructions are**
+- `unzip` ▶️ unzip a given `.zip` file

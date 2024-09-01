@@ -27,3 +27,7 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 # `003xxxxxx` something the user has done
 ## `003001xxx` something wrong with the user input
 - `003001001` to few arguments: missing package name
+
+# `004xxxxxx` lookup things
+## `004001xxx` file search
+### `004001001` no package found (no index entry found) when performing package search

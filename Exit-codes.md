@@ -13,6 +13,9 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 # `001xxxxxx` IO-operation
 ## `001001xxx` file operation
 ### `001001001` an error occurred when trying to read the contents of a .txt file
+### `001001002` an error occurred when trying to read the contents of a .json file
+### `001001003` an error occurred when trying to read the contents of INDEX_remote.json
+### `001001004` an error occurred when trying to read the contents of INDEX_local.json
 
 # `002xxxxxx` something with detection
 ## `002001xxx` software

@@ -7,8 +7,8 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 ```
 
 # general error codes
-### `0` no major errors occurred
-### `1` an unspecified error occurred
+- `0` no major errors occurred
+- `1` an unspecified error occurred
 > ℹ️ view logfile.txt for more information
 # `001xxxxxx` IO-operation
 ## `001001xxx` file operation
@@ -31,3 +31,7 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 # `004xxxxxx` lookup things
 ## `004001xxx` file search
 ### `004001001` no package found (no index entry found) when performing package search
+
+# `005xxxxxx` internal errors
+## `005001xxx` unset parameters
+- `005001001` missing parameters (either destinationPath or targetURL) in DownloadAgent

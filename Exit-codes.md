@@ -26,7 +26,8 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 
 # `003xxxxxx` something the user has done
 ## `003001xxx` something wrong with the user input
-- `003001001` to few arguments: missing package name
+- `003001000` some bad input from the user
+- `003001001` too few arguments: missing package name
 
 # `004xxxxxx` lookup things
 ## `004001xxx` file search

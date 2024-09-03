@@ -30,7 +30,7 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 - `003001001` too few arguments: missing package name
 
 # `004xxxxxx` lookup things
-## `004001xxx` file search
+## `004001xxx` index search
 ### `004001001` no package found (no index entry found) when performing package search
 
 # `005xxxxxx` internal errors

@@ -41,3 +41,7 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 # `006xxxxxx` networking
 ## `006001xxx` download
 - `006001001` a file-download failed
+
+# `007xxxxxx` Package management
+## `007001xxx` Installation
+- `007001001` missing target URL (internal)

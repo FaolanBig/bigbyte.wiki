@@ -35,7 +35,8 @@ grep "GlobalErrorLevel_setTo:" logfile.txt
 
 # `005xxxxxx` internal errors
 ## `005001xxx` unset parameters
-- `005001001` missing parameters (either destinationPath, targetURL or fileName are not properly set) in DownloadAgent
+- `005001001` missing parameters (either destinationPath, targetURL or fileName are not properly set) in DownloadAgent_singleFile
+- `005001002` missing parameters in DownloadAgent_multiFile --> one or more parameter lists don't contain enough entries
 
 # `006xxxxxx` networking
 ## `006001xxx` download
